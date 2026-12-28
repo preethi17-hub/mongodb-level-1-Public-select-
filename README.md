@@ -41,3 +41,7 @@ Screenshots of the cluster, database, inserted documents and filter results will
 8. Conclusion
 
 Successfully created a MongoDB Atlas database, inserted five documents and executed a filter query.
+
+Problem: MongoDB Shell (mongosh) does not officially support direct installation on Android.
+
+Solution: Used MongoDB Atlas Data Explorer through a mobile browser to create the database, insert 5 documents, and execute a filter query.
